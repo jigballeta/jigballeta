@@ -82,9 +82,13 @@ Turn a concept sheet into a rigged, textured Roblox R15 character made of parts.
 
 A single-player, narrative-driven horror game. You play a man haunted by the vengeful spirit of his late wife after he remarries.
 
+- **Role:** Game Designer and Developer
+
 ### 🔎 Cold Cases
 
 A visual novel. Rookie detective Gabriel Bayot investigates a double murder as his first assignment.
+
+- **Role:** Game Designer and Developer
 
 ## 💼 Experience
 
