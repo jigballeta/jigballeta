@@ -2,7 +2,7 @@
 
 # Hi, I'm Nijo 👋
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1200&color=14B8A6&center=true&vCenter=true&width=520&height=50&lines=Game+Developer;Game+QA+Tester;Building+Game+Balance+Tools;AI+Content+Creator" alt="Typing animation cycling through: Game Developer, Game QA Tester, Building Game Balance Tools, AI Content Creator" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=1200&color=14B8A6&center=true&vCenter=true&width=520&height=50&lines=Game+Developer;Game+QA+Tester;Building+Game+Balance+Tools" alt="Typing animation cycling through: Game Developer, Game QA Tester, Building Game Balance Tools" />
 
 **Game Developer | QA Tester | Open-Source Game Tools**
 
@@ -12,7 +12,7 @@
 
 I test live mobile games and build open-source tools for game developers. One of my tools finds the upgrade that makes players wait. Another turns a concept sheet into a rigged Roblox character.
 
-I studied Game Design and Development, and I've worked across gameplay programming, QA, community management and AI video.
+I studied Game Design and Development, and I've worked across gameplay programming, QA and community management.
 
 **Interests:** Game Balance · Gameplay Systems · Game QA · Roblox · Horror Games · AI Tools · Open Source
 
@@ -20,8 +20,7 @@ I studied Game Design and Development, and I've worked across gameplay programmi
 
 - **Growing [BalanceKit](https://github.com/jigballeta/BalanceKit):** reviewing pull requests and helping new contributors get started.
 - **Connecting game tools to AI agents:** BalanceKit's MCP server is now [listed on Glama](https://glama.ai/mcp/servers/jigballeta/BalanceKit).
-- **Making Cursed Descent:** a Roblox horror obby, with characters from my [character pipeline](https://github.com/jigballeta/Roblox-hunyuan-character-skill).
-- **Producing promo videos with AI:** short product videos with AI voiceover.
+- **Making a horror game.**
 
 ## 🛠️ Tech Stack
 
@@ -49,7 +48,6 @@ I studied Game Design and Development, and I've worked across gameplay programmi
 ![Google Colab](https://img.shields.io/badge/Google_Colab-0F766E?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-0F766E?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-0F766E?style=for-the-badge&logo=claude&logoColor=white)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-0F766E?style=for-the-badge&logo=elevenlabs&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F766E?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
@@ -95,7 +93,7 @@ A visual novel. Rookie detective Gabriel Bayot investigates a double murder as h
 | Role | Where | When |
 |---|---|---|
 | QA Tester | Mobile games | Apr 2026 – Present |
-| AI Content Creator, Video Editor and Marketing Specialist | Freelance | 2025 – 2026 |
+| Video Editor and Marketing Specialist | Freelance | 2025 – 2026 |
 | Programmer / QA Tester | Grid-Lock Games | 2025 |
 | Community Manager | Whole Earth Foundation | 2022 – 2023 |
 
